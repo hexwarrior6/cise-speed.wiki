@@ -1,5 +1,3 @@
-# CISE_SPEED Team Portfolio/Wiki
-
 Welcome to the CISE_SPEED team portfolio/wiki page. This serves as a central location for all important links related to our project.
 
 ## Links
